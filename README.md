@@ -135,3 +135,4 @@ print("L2 Selection:", X.columns[ridge.get_support()].tolist())
 
 # RESULT:
      
+Feature scaling and feature selection process has been successfullyperformed on the data set.
